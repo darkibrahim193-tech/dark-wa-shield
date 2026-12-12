@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+dark-wa-shield-report-*.json
+dark-wa-shield-report-*.html
+reports/
