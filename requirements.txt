@@ -1,0 +1,2 @@
+# DARK-WA-SHIELD v3.0.7 uses only the Python standard library.
+# No packages need to be installed on any platform.
